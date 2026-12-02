@@ -118,8 +118,8 @@ using namespace DirectX;
 	#include "Windows64\GameConfig\Minecraft.spa.h"
 	#include "Windows64\Social\SocialManager.h"
 	#include "Common\Audio\SoundEngine.h"
-	#include "Windows64\Iggy\include\iggy.h"
-	#include "Windows64\Iggy\gdraw\gdraw_d3d11.h"
+	#include "External\Iggy\Platforms\Windows64\include\iggy.h"
+	#include "External\Iggy\Platforms\Windows64\gdraw\gdraw_d3d11.h"
 	#include "Windows64\Windows64_UIController.h"
 
 #include "Common\ConsoleGameMode.h"

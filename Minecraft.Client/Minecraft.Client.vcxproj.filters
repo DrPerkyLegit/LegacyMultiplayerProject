@@ -418,23 +418,23 @@
     <None Include="Windows64\GameConfig\Minecraft.spa">
       <Filter>Windows64\GameConfig</Filter>
     </None>
-    <None Include="Windows64\Iggy\gdraw\gdraw_d3d1x_shared.inl">
-      <Filter>Windows64\Iggy\gdraw</Filter>
-    </None>
-    <None Include="Windows64\Iggy\gdraw\gdraw_gl_shaders.inl">
-      <Filter>Windows64\Iggy\gdraw</Filter>
-    </None>
-    <None Include="Windows64\Iggy\gdraw\gdraw_gl_shared.inl">
-      <Filter>Windows64\Iggy\gdraw</Filter>
-    </None>
-    <None Include="Windows64\Iggy\gdraw\gdraw_shared.inl">
-      <Filter>Windows64\Iggy\gdraw</Filter>
-    </None>
-    <None Include="Windows64\Iggy\gdraw\gdraw_d3d10_shaders.inl">
-      <Filter>Windows64\Iggy\gdraw</Filter>
-    </None>
     <None Include="Network Implementation Notes.txt">
       <Filter>Common\Source Files\Network</Filter>
+    </None>
+    <None Include="External\Iggy\Platforms\Windows64\gdraw\gdraw_d3d10_shaders.inl">
+      <Filter>Header Files</Filter>
+    </None>
+    <None Include="External\Iggy\Platforms\Windows64\gdraw\gdraw_d3d1x_shared.inl">
+      <Filter>Header Files</Filter>
+    </None>
+    <None Include="External\Iggy\Platforms\Windows64\gdraw\gdraw_gl_shaders.inl">
+      <Filter>Header Files</Filter>
+    </None>
+    <None Include="External\Iggy\Platforms\Windows64\gdraw\gdraw_gl_shared.inl">
+      <Filter>Header Files</Filter>
+    </None>
+    <None Include="External\Iggy\Platforms\Windows64\gdraw\gdraw_shared.inl">
+      <Filter>Header Files</Filter>
     </None>
   </ItemGroup>
   <ItemGroup>
@@ -1740,24 +1740,6 @@
     <ClInclude Include="Common\UI\UIController.h">
       <Filter>Common\Source Files\UI</Filter>
     </ClInclude>
-    <ClInclude Include="Windows64\Iggy\include\gdraw.h">
-      <Filter>Windows64\Iggy\include</Filter>
-    </ClInclude>
-    <ClInclude Include="Windows64\Iggy\include\iggy.h">
-      <Filter>Windows64\Iggy\include</Filter>
-    </ClInclude>
-    <ClInclude Include="Windows64\Iggy\include\iggyexpruntime.h">
-      <Filter>Windows64\Iggy\include</Filter>
-    </ClInclude>
-    <ClInclude Include="Windows64\Iggy\include\iggyperfmon.h">
-      <Filter>Windows64\Iggy\include</Filter>
-    </ClInclude>
-    <ClInclude Include="Windows64\Iggy\include\rrCore.h">
-      <Filter>Windows64\Iggy\include</Filter>
-    </ClInclude>
-    <ClInclude Include="Windows64\Iggy\gdraw\gdraw_d3d11.h">
-      <Filter>Windows64\Iggy\gdraw</Filter>
-    </ClInclude>
     <ClInclude Include="Windows64\Windows64_UIController.h">
       <Filter>Windows64</Filter>
     </ClInclude>
@@ -2190,24 +2172,6 @@
     <ClInclude Include="TeleportCommand.h">
       <Filter>net\minecraft\server\commands</Filter>
     </ClInclude>
-    <ClInclude Include="Common\Network\Sony\SQRNetworkPlayer.h">
-      <Filter>Common\Source Files\Network\Sony</Filter>
-    </ClInclude>
-    <ClInclude Include="Common\Network\Sony\SQRNetworkManager.h">
-      <Filter>Common\Source Files\Network\Sony</Filter>
-    </ClInclude>
-    <ClInclude Include="Common\Network\Sony\PlatformNetworkManagerSony.h">
-      <Filter>Common\Source Files\Network\Sony</Filter>
-    </ClInclude>
-    <ClInclude Include="Common\Network\Sony\NetworkPlayerSony.h">
-      <Filter>Common\Source Files\Network\Sony</Filter>
-    </ClInclude>
-    <ClInclude Include="Common\Network\Sony\SonyHttp.h">
-      <Filter>Common\Source Files\Network\Sony</Filter>
-    </ClInclude>
-    <ClInclude Include="Common\Network\Sony\SonyCommerce.h">
-      <Filter>Common\Source Files\Network\Sony</Filter>
-    </ClInclude>
     <ClInclude Include="Common\GameRules\StartFeature.h">
       <Filter>Common\Source Files\GameRules\LevelGeneration</Filter>
     </ClInclude>
@@ -2225,9 +2189,6 @@
     </ClInclude>
     <ClInclude Include="Common\UI\UIFontData.h">
       <Filter>Common\Source Files\UI</Filter>
-    </ClInclude>
-    <ClInclude Include="Common\Network\Sony\SonyRemoteStorage.h">
-      <Filter>Common\Source Files\Network\Sony</Filter>
     </ClInclude>
     <ClInclude Include="Common\UI\UIComponent_DebugUIMarketingGuide.h">
       <Filter>Common\Source Files\UI\Components</Filter>
@@ -2278,6 +2239,24 @@
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="Common\XML\xmlFilesCallback.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="External\Iggy\Platforms\Windows64\gdraw\gdraw_d3d11.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="External\Iggy\Platforms\Windows64\include\gdraw.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="External\Iggy\Platforms\Windows64\include\iggy.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="External\Iggy\Platforms\Windows64\include\iggyexpruntime.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="External\Iggy\Platforms\Windows64\include\iggyperfmon.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="External\Iggy\Platforms\Windows64\include\rrCore.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
@@ -3455,9 +3434,6 @@
     <ClCompile Include="Common\UI\UIController.cpp">
       <Filter>Common\Source Files\UI</Filter>
     </ClCompile>
-    <ClCompile Include="Windows64\Iggy\gdraw\gdraw_d3d11.cpp">
-      <Filter>Windows64\Iggy\gdraw</Filter>
-    </ClCompile>
     <ClCompile Include="Windows64\Windows64_UIController.cpp">
       <Filter>Windows64</Filter>
     </ClCompile>
@@ -3875,18 +3851,6 @@
     <ClCompile Include="TeleportCommand.cpp">
       <Filter>net\minecraft\server\commands</Filter>
     </ClCompile>
-    <ClCompile Include="Common\Network\Sony\NetworkPlayerSony.cpp">
-      <Filter>Common\Source Files\Network\Sony</Filter>
-    </ClCompile>
-    <ClCompile Include="Common\Network\Sony\PlatformNetworkManagerSony.cpp">
-      <Filter>Common\Source Files\Network\Sony</Filter>
-    </ClCompile>
-    <ClCompile Include="Common\Network\Sony\SQRNetworkPlayer.cpp">
-      <Filter>Common\Source Files\Network\Sony</Filter>
-    </ClCompile>
-    <ClCompile Include="Common\Network\Sony\SonyHttp.cpp">
-      <Filter>Common\Source Files\Network\Sony</Filter>
-    </ClCompile>
     <ClCompile Include="Common\GameRules\StartFeature.cpp">
       <Filter>Common\Source Files\GameRules\LevelGeneration</Filter>
     </ClCompile>
@@ -3896,9 +3860,6 @@
     <ClCompile Include="Common\XUI\XUI_Teleport.cpp">
       <Filter>Xbox\Source Files\XUI\Menu screens</Filter>
     </ClCompile>
-    <ClCompile Include="Common\Network\Sony\SQRNetworkManager.cpp">
-      <Filter>Common\Source Files\Network\Sony</Filter>
-    </ClCompile>
     <ClCompile Include="Common\UI\UIScene_DebugCreateSchematic.cpp">
       <Filter>Common\Source Files\UI\Scenes\Debug</Filter>
     </ClCompile>
@@ -3907,9 +3868,6 @@
     </ClCompile>
     <ClCompile Include="Common\UI\UIFontData.cpp">
       <Filter>Common\Source Files\UI</Filter>
-    </ClCompile>
-    <ClCompile Include="Common\Network\Sony\SonyRemoteStorage.cpp">
-      <Filter>Common\Source Files\Network\Sony</Filter>
     </ClCompile>
     <ClCompile Include="Common\UI\UIComponent_DebugUIMarketingGuide.cpp">
       <Filter>Common\Source Files\UI\Components</Filter>
@@ -3950,6 +3908,9 @@
     <ClCompile Include="Common\Network\NetworkPlayerStub.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="External\Iggy\Platforms\Windows64\gdraw\gdraw_d3d11.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <Library Include="Windows64\4JLibs\libs\4J_Render_PC.lib">
@@ -3964,20 +3925,14 @@
     <Library Include="Windows64\4JLibs\libs\4J_Input_d.lib">
       <Filter>Windows64\4JLibs\libs</Filter>
     </Library>
-    <Library Include="Windows64\Iggy\lib\iggy_w64.lib">
-      <Filter>Windows64\Iggy\lib</Filter>
-    </Library>
-    <Library Include="Windows64\Iggy\lib\iggyexpruntime_w64.lib">
-      <Filter>Windows64\Iggy\lib</Filter>
-    </Library>
-    <Library Include="Windows64\Iggy\lib\iggyperfmon_w64.lib">
-      <Filter>Windows64\Iggy\lib</Filter>
-    </Library>
     <Library Include="Windows64\4JLibs\libs\4J_Storage.lib">
       <Filter>Windows64\4JLibs\libs</Filter>
     </Library>
     <Library Include="Windows64\4JLibs\libs\4J_Storage_d.lib">
       <Filter>Windows64\4JLibs\libs</Filter>
     </Library>
+    <Library Include="External\Iggy\Build\Windows64\iggyperfmon_w64.lib" />
+    <Library Include="External\Iggy\Build\Windows64\iggyexpruntime_w64.lib" />
+    <Library Include="External\Iggy\Build\Windows64\iggy_w64.lib" />
   </ItemGroup>
 </Project>
