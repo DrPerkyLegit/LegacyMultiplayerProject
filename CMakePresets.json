@@ -1,0 +1,31 @@
+{
+  "version": 5,
+  "cmakeMinimumRequired": { "major": 3, "minor": 24, "patch": 0 },
+  "configurePresets": [
+    {
+      "name": "common",
+      "hidden": true,
+      "binaryDir": "${sourceDir}/build/${presetName}",
+      "cacheVariables": {
+        "PLATFORM_NAME": "Windows64",
+        "PLATFORM_DEFINES": "_WINDOWS64"
+      }
+    },
+    {
+      "name": "vs-base",
+      "hidden": true,
+      "inherits": "common",
+      "generator": "Visual Studio 17 2022",
+      "architecture": "x64"
+    },
+    {
+      "name": "windows64",
+      "displayName": "Windows64 - Visual Studio 2022",
+      "inherits": "vs-base"
+    }
+  ],
+  "buildPresets": [
+    { "name": "windows64-debug",   "displayName": "Windows64 - Debug",   "configurePreset": "windows64", "configuration": "Debug" },
+    { "name": "windows64-release", "displayName": "Windows64 - Release", "configurePreset": "windows64", "configuration": "Release" }
+  ]
+}

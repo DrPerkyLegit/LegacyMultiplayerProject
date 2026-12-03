@@ -71,10 +71,10 @@ typedef unsigned __int64 __uint64;
 
 void MemSect(int sect);
 
-#include "..\Minecraft.Client\Windows64\4JLibs\inc\4J_Profile.h"
-#include "..\Minecraft.Client\Windows64\4JLibs\inc\4J_Render.h"
-#include "..\Minecraft.Client\Windows64\4JLibs\inc\4J_Storage.h"
-#include "..\Minecraft.Client\Windows64\4JLibs\inc\4J_Input.h"
+#include "..\Minecraft.Client\External\4JLibs\inc\4J_Profile.h"
+#include "..\Minecraft.Client\External\4JLibs\inc\4J_Render.h"
+#include "..\Minecraft.Client\External\4JLibs\inc\4J_Storage.h"
+#include "..\Minecraft.Client\External\4JLibs\inc\4J_Input.h"
 
 #include "..\Minecraft.Client\Common\Network\GameNetworkManager.h"
 

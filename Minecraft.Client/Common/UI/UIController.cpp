@@ -19,7 +19,7 @@
 
 //#define ENABLE_IGGY_EXPLORER
 #ifdef ENABLE_IGGY_EXPLORER
-#include "Windows64\Iggy\include\iggyexpruntime.h"
+#include "External\Iggy\Platforms\Windows64\include\iggyexpruntime.h"
 #endif
 
 //#define ENABLE_IGGY_PERFMON
@@ -29,7 +29,7 @@
 #define PM_ORIGIN_Y 34
 
 #if defined(__WINDOWS64)
-#include "Windows64\Iggy\include\iggyperfmon.h"
+#include "External\Iggy\Platforms\Windows64\include\iggyperfmon.h"
 #endif
 
 #endif

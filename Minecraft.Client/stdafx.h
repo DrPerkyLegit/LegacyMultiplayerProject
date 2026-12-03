@@ -75,10 +75,10 @@ using namespace DirectX;
 #include "..\Minecraft.World\compression.h"
 #include "..\Minecraft.World\PerformanceTimer.h"
 
-	#include "Windows64\4JLibs\inc\4J_Input.h"	
-	#include "Windows64\4JLibs\inc\4J_Profile.h"
-	#include "Windows64\4JLibs\inc\4J_Render.h"
-	#include "Windows64\4JLibs\inc\4J_Storage.h"
+	#include "External\4JLibs\inc\4J_Input.h"	
+	#include "External\4JLibs\inc\4J_Profile.h"
+	#include "External\4JLibs\inc\4J_Render.h"
+	#include "External\4JLibs\inc\4J_Storage.h"
 
 	#include "Windows64\Windows64_KeyboardInput.h"
 

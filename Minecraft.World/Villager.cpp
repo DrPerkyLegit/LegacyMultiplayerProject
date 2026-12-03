@@ -1,4 +1,5 @@
 #include "stdafx.h"
+#include <random>
 #include "com.mojang.nbt.h"
 #include "net.minecraft.world.entity.ai.goal.h"
 #include "net.minecraft.world.entity.ai.navigation.h"
@@ -529,7 +530,7 @@ void Villager::addOffers(int addCount)
 	}
 
 	// shuffle the list to make it more interesting
-	std::random_shuffle(newOffers->begin(), newOffers->end());
+	std::shuffle(newOffers->begin(), newOffers->end(), std::mt19937{ std::random_device{}() });
 
 	if (offers == NULL)
 	{
