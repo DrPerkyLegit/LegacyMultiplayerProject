@@ -53,8 +53,11 @@ function(add_minecraft_executable target)
 
   set_target_properties(${target} PROPERTIES
     RUNTIME_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/${target}"
-    VS_DEBUGGER_WORKING_DIRECTORY "$<TARGET_FILE_DIR:${target}>"
     FOLDER "Minecraft"
+  )
+
+  set_target_properties(${target} PROPERTIES
+    VS_DEBUGGER_WORKING_DIRECTORY "${CMAKE_BINARY_DIR}/${target}"
   )
 
   target_link_libraries(${target} PRIVATE
